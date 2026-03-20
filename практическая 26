@@ -1,0 +1,73 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+	setlocale(0, "");
+
+	const int A = 0;
+	int enter;
+	cout << "[Меню]" << endl;
+	cout << endl;
+	cout << "[1]Начать игру" << endl;
+	cout << "[2]Статистика" << endl;
+	cout << "[3]Настройки" << endl;
+	cout << "[0]Выйти" << endl;
+	cin >> enter;
+
+	while (A==0) {
+		
+		switch (enter) {
+
+			//игра
+		case 1:
+
+			break;
+
+			//статистика
+		case 2:
+			break;
+
+			//Настройки
+		case 3:
+
+			system("cls");
+
+			cout << "+ | Настройки игрока" << endl;
+			cout << endl;
+			cout << "[1] | Игрок 1" << endl;
+			cout << "[2] | Игрок 2" << endl;
+			cout << endl;
+			cout << "> | Ввод: ";
+			cin >> enter;
+
+			if (enter == 1) {
+				cout<< "+ | Настройки игрока [1]" << endl;
+				cout << endl;
+				cout << "1 | Ник      : Игрок 1" << endl;
+				cout << "2 | Цвет     : " ; 
+				cout << "\033[31mКрасный\033[0m" << endl;
+				cout << endl;
+				cout << "3 | Ввод: ";
+
+			}
+
+			break;
+
+			//выход из игры
+		case 0:
+
+			system("cls");
+			cout << "Вы вышли из игры";
+
+			return 0;
+			break;
+		}
+	}
+
+
+
+
+
+
+
+}
