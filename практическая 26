@@ -2,16 +2,36 @@
 #include <Windows.h>
 using namespace std;
 
+int name_2(string name2, int enter) {					//Насройки игрока 2
+	
+	system("cls");
+
+	switch (enter) {
+	case 1:
+		cout << "Введите ник" << endl;
+		cout << "Ввод: ";
+		cin >> name2;
+		return name2;
+		break;
+	
+	}
+	
+}
+
+
+
 int main() {
 
 	SetConsoleCP(65001);
 	SetConsoleOutputCP(65001);
 
-	
-	int enter;
-	int _;
-	string name1 = "Игрок 1";
-	string name2 = "Игрок 2";
+
+	int enter;//значения
+	int color1;//цвет для игрока1
+	int color2;//цвет для Игрока2
+	int _;//пустота в конце при выходе
+	char name1 = 'nam';
+	string name2 = "name2";
 
 	cout << "[Меню]" << endl;
 	cout << endl;
@@ -64,11 +84,20 @@ int main() {
 				cin >> enter;
 
 				if (enter == 1) {
-					
-					cout << "[1]Введите ник: ";
-					cout << "[2]Выход";
-					cin >> name1;
 
+					switch (enter) {
+
+					case(1):
+						cout << "Введите ник" << endl;
+						cin >> name1;
+						break;
+					case(2):
+						cout << "Выберите цвет" << endl;
+						cout << "Красный";
+						cout << "Синий";
+						cin >> color1;
+						break;
+					}
 				}
 			}
 
@@ -82,8 +111,24 @@ int main() {
 				cout << endl;
 				cout << " >  | Ввод: ";
 				cin >> enter;
-			}
 
+				system("cls");
+				
+				cout << name_2(name2, 1);
+				
+
+				cout << "+ | Настройки игрока [2]" << endl;
+				cout << endl;
+				cout << "1 | Ник      : " << name2 << endl;
+				cout << "2 | Цвет     : ";
+				cout << "\033[31mКрасный\033[0m" << endl;
+				cout << "3 | Выход";
+				cout << endl;
+				cout << " >  | Ввод: ";
+				cin >> enter;
+
+			}
+			
 			if (enter == 3) {
 				cout << "[Меню]" << endl;
 				cout << endl;
@@ -91,6 +136,7 @@ int main() {
 				cout << "[2]Статистика" << endl;
 				cout << "[3]Настройки" << endl;
 				cout << "[0]Выйти" << endl;
+				cout << "[-]Ввод";
 				cin >> enter;
 			}
 			break;
